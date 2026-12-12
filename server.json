@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.burs-ia/mcp",
+  "title": "Burs-IA",
+  "description": "Is this MCP server working right now? Free live checks of public MCP servers, with signed receipts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://burs-ia.com",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://burs-ia.com/mcp" }
+  ]
+}
