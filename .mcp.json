@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "burs-ia": {
+      "type": "http",
+      "url": "https://burs-ia.com/mcp"
+    }
+  }
+}
