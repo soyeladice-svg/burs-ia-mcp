@@ -111,3 +111,7 @@ The full, current list is always what `tools/list` returns.
 ---
 
 © 2026 Burs-IA. The text of this README may be shared with credit.
+
+## Agent skill
+
+[`skills/burs-ia-preflight/SKILL.md`](skills/burs-ia-preflight/SKILL.md) teaches an agent when to call Burs-IA: before connecting to a public MCP server, check whether it works today, how much context its tool list costs, and whether its tools changed since it was last measured.
