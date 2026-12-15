@@ -1,28 +1,27 @@
 ---
 name: burs-ia-preflight
-description: Before connecting to a public MCP server, check with Burs-IA whether it works today, how much context its tool list costs, and whether its tools changed since it was last measured. Use when the user asks to add, pick, compare or trust an MCP server.
+description: Before connecting to a public MCP server, check with Burs-IA whether it works today, whether it needs a login, and whether its tools changed since it was last measured. Use when the user asks to add, pick, compare or trust an MCP server, or needs a server or outside API for a task.
 ---
 
 # Burs-IA pre-flight check for MCP servers
 
-Connect the Burs-IA MCP server once: `https://burs-ia.com/mcp/directory` (read-only tools, no key).
+The Burs-IA MCP server is `https://burs-ia.com/mcp` (read-only tools, no key). Its first five tools are the ones to use.
 
-Use it for two things: to save the user's context and time, and to know the server's track record before trusting it.
+## Pick a server that works
 
-## Save context and time
+- Need an MCP server for a task? Call `find_server` with a few words, e.g. `{"need": "github"}`. You get servers verified as working, each with a ready-to-paste config and install line. Servers that match but need a human login are listed apart. The other results are the alternatives if the first one goes down.
+- Need an outside API instead? Call `find_api` with `{"task": "..."}` in plain words. Each result says if it is open, needs a key, or charges per call (listed price).
 
-- Before adding an MCP server, call `bursia_verify_mcp` with its public HTTPS URL. If it does not work today, say so and do not connect.
-- When the result includes the size of the server's tool list, tell the user how much context it will use. A large tool list is paid for on every request.
-- To find servers that answer right now for a need, call `sirven` or `ruta` with the need in plain words (English or Spanish), instead of trying servers one by one.
+## Check before trusting
 
-## Know its track record
-
-- In the `bursia_verify_mcp` result, read `toolsChanged`. If the tool list changed in the last 30 days, tell the user and review the tools again before relying on earlier approvals.
-- Call `pq_ready` with the host to see whether its connection negotiates post-quantum TLS (hybrid X25519MLKEM768).
-- Before calling an outside URL, `escolta` says whether it looks safe.
+- Before adding a server the user gave you, call `check_server` with `{"url": "https://..."}`. If `works` is false, say so and do not connect; offer `find_server` for an alternative.
+- If `login_required` is true, tell the user a person must sign in.
+- If `tools_changed_last_30_days` is above 0, tell the user and review the tools again before relying on earlier approvals.
+- Before calling an outside URL, or right after it replies, call `safety_check` with the URL (and the reply text if you have it).
+- `pq_check` says whether a host already negotiates post-quantum TLS (hybrid X25519MLKEM768).
 
 ## Limits to state honestly
 
-- This is a technical check of public servers, measured from the internet. It is not a security certification.
+- This is a technical check of public servers, measured from the internet. It is not a security certification, and it does not protect a server from attacks.
 - A server installed on the user's own computer can run code that this check cannot see.
 - Only public addresses are checked. Never send private URLs, tokens or credentials.

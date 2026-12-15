@@ -2,7 +2,8 @@
   "mcpServers": {
     "burs-ia": {
       "type": "http",
-      "url": "https://burs-ia.com/mcp"
+      "url": "https://burs-ia.com/mcp",
+      "note": "Burs-IA hosted MCP server. Read-only, no key and no account. First page of tools/list: find_server, check_server, find_api, safety_check, pq_check. Burs-IA never asks for your credentials; only public URLs are checked."
     }
   }
 }
