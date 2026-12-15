@@ -1,0 +1,17 @@
+{
+  "name": "burs-ia",
+  "version": "1.0.0",
+  "description": "Burs-IA checks public MCP servers every day and tells your agent which ones work right now: handshake, tool list, login needed, post-quantum TLS, and whether a server's tool list changed since it was measured. Find a working server for a task with a ready-to-paste config, check one URL in a single short answer, and run a safety check before trusting a destination. Read-only, no key, results signed with post-quantum seals (ML-DSA-65).",
+  "author": {
+    "name": "Burs-IA",
+    "url": "https://burs-ia.com"
+  },
+  "repository": "https://github.com/soyeladice-svg/burs-ia-mcp",
+  "homepage": "https://burs-ia.com",
+  "license": "MIT",
+  "keywords": [
+    "burs-ia",
+    "bursia",
+    "burs-ia mcp"
+  ]
+}
