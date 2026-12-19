@@ -57,6 +57,16 @@ Add a remote MCP server with the URL `https://burs-ia.com/mcp` and no authentica
 
 Your client must support remote MCP servers over Streamable HTTP. Clients that only run local (stdio) servers cannot connect directly.
 
+### Gemini CLI
+
+Install Burs-IA as a Gemini CLI extension with one command:
+
+```bash
+gemini extensions install https://github.com/soyeladice-svg/burs-ia-mcp
+```
+
+The extension only registers the remote server `https://burs-ia.com/mcp` (see `gemini-extension.json`). Nothing runs on your machine.
+
 ### Quick test with curl
 
 ```bash
