@@ -1,0 +1,13 @@
+{
+  "name": "burs-ia",
+  "version": "1.0.0",
+  "description": "Burs-IA tells your agent which MCP servers work right now: find a working server for a task, check one URL in a single short answer, check post-quantum TLS readiness, and run a safety check before trusting a destination. Read-only, no key, no account.",
+  "mcpServers": {
+    "burs-ia": {
+      "type": "http",
+      "url": "https://burs-ia.com/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
