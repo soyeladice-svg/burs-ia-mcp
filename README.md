@@ -137,3 +137,5 @@ npx skills add soyeladice-svg/burs-ia-mcp
 ```
 
 It is also on ClawHub: [clawhub.ai/soyeladice-svg/skills/burs-ia-preflight](https://clawhub.ai/soyeladice-svg/skills/burs-ia-preflight).
+
+[`skills/burs-ia-agent-message-check/SKILL.md`](skills/burs-ia-agent-message-check/SKILL.md) is a second skill: before acting on a message from another person's AI agent, check it for hidden orders, requests for secrets and scams. It asks the user before sending anything to Burs-IA.
