@@ -129,3 +129,11 @@ Burs-IA is listed on Glama: [glama.ai/mcp/connectors/com.burs-ia/mcp](https://gl
 ## Agent skill
 
 [`skills/burs-ia-preflight/SKILL.md`](skills/burs-ia-preflight/SKILL.md) teaches an agent when to call Burs-IA: before connecting to a public MCP server, check whether it works today, how much context its tool list costs, and whether its tools changed since it was last measured.
+
+Install it with the open skills CLI (Claude Code, Cursor, GitHub Copilot, Gemini CLI and other agents that read `SKILL.md`):
+
+```bash
+npx skills add soyeladice-svg/burs-ia-mcp
+```
+
+It is also on ClawHub: [clawhub.ai/soyeladice-svg/skills/burs-ia-preflight](https://clawhub.ai/soyeladice-svg/skills/burs-ia-preflight).
