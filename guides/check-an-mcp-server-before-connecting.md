@@ -46,6 +46,10 @@ A server that works is not necessarily safe. Don't hand over keys in the first t
 
 Each check uses only the handshake and the tool list. We never run anyone's tools and never use credentials. One check a day will miss short outages.
 
+Two limits of these figures. About 370 of the 5,686 servers counted as "don't answer" told us to slow down (HTTP 429): they are alive. And our daily check still starts with the older `initialize` handshake, which the 2026-07-28 version of MCP removed, so some servers that only speak the new version may be counted as failing.
+
+*Note added on December 30, 2026.*
+
 These checks are run by Burs-IA, an independent project. You can test a server for free, with no account, at [burs-ia.com/check](https://burs-ia.com/check). It is a technical check, not a security certification.
 
 Written with AI assistance. The numbers are our own measurements. If something is wrong, open an issue and we will correct it.
