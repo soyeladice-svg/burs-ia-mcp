@@ -100,6 +100,10 @@ The full, current list is always what `tools/list` returns.
 - *"Which MCP server should I use to send email?"* → `ruta`
 - *"Is it safe for my agent to call this URL?"* → `escolta`
 
+## Guide
+
+[How to tell if an MCP server works before you connect your agent](guides/check-an-mcp-server-before-connecting.md) ([español](guides/check-an-mcp-server-before-connecting.es.md)), with figures from our daily checks.
+
 ## Listed on Glama
 
 Burs-IA is listed on Glama: [glama.ai/mcp/connectors/com.burs-ia/mcp](https://glama.ai/mcp/connectors/com.burs-ia/mcp). There you can browse its tools and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your own client.
