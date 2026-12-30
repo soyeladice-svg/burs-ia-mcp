@@ -46,6 +46,10 @@ Que un servidor funcione no quiere decir que sea seguro. No le entregues claves 
 
 Cada revisión usa solo el saludo y la lista de herramientas. No ejecutamos las herramientas de nadie ni usamos credenciales. Una revisión al día no ve las caídas cortas.
 
+Dos límites de estas cifras. Unos 370 de los 5.686 servidores contados como «no responden» nos pidieron ir más despacio (HTTP 429): están vivos. Y nuestra revisión diaria todavía empieza con el saludo antiguo `initialize`, que la versión 2026-07-28 de MCP eliminó, así que algunos servidores que solo hablan la versión nueva pueden aparecer como falla.
+
+*Nota agregada el 30 de diciembre de 2026.*
+
 Estas revisiones las hace Burs-IA, un proyecto independiente. Puedes probar un servidor gratis y sin cuenta en [burs-ia.com/check](https://burs-ia.com/check). Es una revisión técnica, no un certificado de seguridad.
 
 Escrito con ayuda de IA. Las cifras son mediciones nuestras. Si algo está mal, abre un issue y lo corregimos.
